@@ -1,0 +1,88 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   HERO SECTION
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  padding: 100px 24px 60px;
+  position: relative;
+  overflow: hidden;
+  background: linear-gradient(145deg, #e8f9f7 0%, #fef3f0 40%, #fdf8ec 100%);
+}
+
+.blob {
+  position: absolute;
+  border-radius: 50%;
+  filter: blur(60px);
+  opacity: 0.45;
+  pointer-events: none;
+}
+
+.blob1 {
+  width: 380px;
+  height: 380px;
+  background: var(--mint);
+  top: -80px;
+  left: -100px;
+}
+
+.blob2 {
+  width: 300px;
+  height: 300px;
+  background: var(--peach);
+  bottom: -60px;
+  right: -80px;
+}
+
+.blob3 {
+  width: 220px;
+  height: 220px;
+  background: var(--yellow);
+  top: 40%;
+  left: 60%;
+}
+
+.hero-tag {
+  display: inline-block;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.5px;
+  text-transform: uppercase;
+  padding: 6px 18px;
+  border-radius: 999px;
+  background: var(--mint);
+  color: #fff;
+  margin-bottom: 20px;
+}
+
+.hero h1 {
+  font-family: var(--font-display);
+  font-weight: 900;
+  line-height: 1.15;
+  max-width: 780px;
+  margin-bottom: 16px;
+}
+
+.hero h1 span {
+  color: var(--mint);
+}
+
+.hero-sub {
+  font-size: 1.05rem;
+  color: var(--mid);
+  max-width: 560px;
+  margin-bottom: 32px;
+}
+
+.hero-chips {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  justify-content: center;
+  margin-bottom: 36px;
+}

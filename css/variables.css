@@ -1,0 +1,52 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   VARIABLES GLOBALES Y COLORES
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+:root {
+  /* COLORES PRINCIPALES */
+  --mint:       #7ECEC4;
+  --peach:      #F4A89A;
+  --yellow:     #F9D77E;
+  --lavender:   #B8A9E3;
+  --blue-light: #93C5FD;
+  --coral:      #a5f3c4;
+
+  /* COLORES NEUTROS */
+  --white:      #FFFFFF;
+  --cream:      #FAFAF7;
+  --dark:       #2D2D2D;
+  --mid:        #555;
+  --light:      #888;
+
+  /* ESPACIOS Y DIMENSIONES */
+  --card-radius: 18px;
+  --sm-radius:   12px;
+  --xs-radius:   10px;
+  --shadow:      0 6px 28px rgba(0, 0, 0, 0.08);
+  --shadow-sm:   0 2px 8px rgba(0, 0, 0, 0.04);
+
+  /* TIPOGRAFÍA */
+  --font-sans:    'Quicksand', sans-serif;
+  --font-display: 'Nunito', sans-serif;
+  --font-size-base: 16px;
+  --line-height:    1.7;
+
+  /* TRANSICIONES */
+  --transition-fast:   0.15s ease;
+  --transition-base:   0.2s ease;
+  --transition-slow:   0.35s ease;
+
+  /* Z-INDEX */
+  --z-nav:      100;
+  --z-modal:    1000;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}

@@ -1,0 +1,43 @@
+Pon estas 5 imagenes en esta carpeta, con estos nombres exactos:
+
+1. 01-portada-infancia.jpg
+   Foto recomendada: ninos pequenos jugando, lectura infantil, estimulacion temprana,
+   aula inicial o cuidador acompanando actividades.
+
+2. 02-herramientas-ia-datos.jpg
+   Foto recomendada: collage/captura donde se vean IA, Excel, graficas, navegador,
+   Chart.js o herramientas digitales usadas.
+
+3. 03-captura-prompt-ia.jpg
+   Foto recomendada: captura de ChatGPT, Claude, Gemini o Copilot respondiendo uno
+   de tus prompts. Que se vea la pregunta y parte de la respuesta.
+
+4. 04-base-datos-excel.jpg
+   Foto recomendada: captura de la base de datos organizada en Excel o Google Sheets.
+   Ideal que se vean columnas como Pais, Problema, Causa, Nivel y Solucion.
+
+5. 05-graficas-dashboard.jpg
+   Foto recomendada: captura de graficas en Excel, Power BI, Looker Studio o del
+   mismo dashboard visual. Debe verse clara y ordenada.
+
+Consejo: usa imagenes horizontales. Si puedes, exportalas en 1600 x 900 px o similar.
+
+Mini imagenes nuevas para la seccion de fuentes/evidencias:
+
+6. mini-01-unicef.jpg
+   Captura pequena de UNICEF Data o logo de UNICEF.
+
+7. mini-02-bid.jpg
+   Captura pequena del BID o pagina de desarrollo infantil temprano.
+
+8. mini-03-ops.jpg
+   Captura pequena de OPS/OMS o herramienta de medicion del desarrollo infantil.
+
+9. mini-04-excel.jpg
+   Captura pequena de tu tabla en Excel.
+
+10. mini-05-grafica.jpg
+    Captura pequena de una grafica o dashboard.
+
+11. mini-06-ia.jpg
+    Captura pequena de la IA respondiendo un prompt.

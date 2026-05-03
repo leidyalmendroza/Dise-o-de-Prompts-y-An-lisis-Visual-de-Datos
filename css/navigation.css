@@ -1,0 +1,42 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   NAVEGACIÓN
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+nav {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  z-index: var(--z-nav);
+  background: rgba(255, 255, 255, 0.92);
+  backdrop-filter: blur(10px);
+  border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  padding: 10px 24px;
+  flex-wrap: wrap;
+}
+
+.nav-logo {
+  font-family: var(--font-display);
+  font-weight: 900;
+  font-size: 15px;
+  margin-right: 8px;
+  color: var(--dark);
+}
+
+nav a {
+  font-size: 12px;
+  font-weight: 700;
+  text-decoration: none;
+  padding: 5px 13px;
+  border-radius: 999px;
+  color: var(--mid);
+  transition: all var(--transition-base);
+}
+
+nav a:hover {
+  background: var(--mint);
+  color: #fff;
+}

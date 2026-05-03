@@ -1,0 +1,19 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   FONDOS Y LAYOUTS ALTERNOS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.bg-light {
+  background: #fff;
+}
+
+.bg-mint-soft {
+  background: linear-gradient(135deg, #f0fdf9, #fafafa);
+}
+
+.bg-gradient-soft {
+  background: linear-gradient(135deg, #e8f9f7, #fef3f0);
+}
+
+.bg-gradient-peach {
+  background: linear-gradient(135deg, #e8f9f7, #fef3f0);
+}

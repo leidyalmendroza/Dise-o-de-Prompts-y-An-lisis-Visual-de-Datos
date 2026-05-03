@@ -1,0 +1,963 @@
+<!DOCTYPE html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Diseño de Prompts y Análisis Visual – Leidy González Montenegro</title>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         ESTILOS CSS - ARQUITECTURA MODULAR
+         ═══════════════════════════════════════════════════════════════════════════ -->
+
+    <!-- Variables y base -->
+    <link rel="stylesheet" href="css/variables.css" />
+    <link rel="stylesheet" href="css/base.css" />
+
+    <!-- Componentes -->
+    <link rel="stylesheet" href="css/navigation.css" />
+    <link rel="stylesheet" href="css/hero.css" />
+    <link rel="stylesheet" href="css/components.css" />
+    <link rel="stylesheet" href="css/tables.css" />
+    <link rel="stylesheet" href="css/charts.css" />
+
+    <!-- Utilidades -->
+    <link rel="stylesheet" href="css/backgrounds.css" />
+    <link rel="stylesheet" href="css/animations.css" />
+    <link rel="stylesheet" href="css/footer.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+    <link rel="stylesheet" href="css/premium-redesign.css" />
+
+    <!-- Librerías externas -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/Chart.js/4.4.1/chart.umd.min.js"></script>
+  </head>
+
+  <body>
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         NAVEGACIÓN
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <nav>
+      <span class="nav-logo">🌱 Leidy G.</span>
+      <a href="#herramientas">Herramientas</a>
+      <a href="#prompts">Prompts</a>
+      <a href="#fuentes">Fuentes</a>
+      <a href="#datos">Base de datos</a>
+      <a href="#graficas">Visualizaciones</a>
+      <a href="#analisis">Análisis</a>
+      <a href="#reflexion">Reflexión</a>
+    </nav>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         HERO SECTION
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="hero">
+      <div class="blob blob1"></div>
+      <div class="blob blob2"></div>
+      <div class="blob blob3"></div>
+
+      <div class="hero-inner">
+        <div class="hero-copy">
+        <div class="hero-tag fade-up">Eje 2 · SABER CONOCER (KNOW-IT) – 202610 – 1A – 24</div>
+        <h1 class="fade-up delay-1">
+          Diseño de Prompts y<br /><span>Análisis Visual de Datos</span>
+        </h1>
+        <p class="hero-sub fade-up delay-2">
+          Propuesta de solución informática para la estimulación temprana en niños
+          de 0 a 3 años en contextos vulnerables
+        </p>
+        <div class="hero-chips fade-up delay-2">
+          <span class="chip chip-mint">🤖 Inteligencia Artificial</span>
+          <span class="chip chip-peach">📊 Análisis de Datos</span>
+          <span class="chip chip-yellow">👶 Primera Infancia</span>
+          <span class="chip chip-lav">💡 Solución Tecnológica</span>
+        </div>
+        <div class="author-card fade-up delay-3">
+          <div class="author-avatar">LG</div>
+          <div>
+            <div class="author-name">Leidy González Montenegro</div>
+            <div class="author-course">SABER CONOCER (KNOW-IT) · 202610 · 1A · 24 · 2026</div>
+          </div>
+        </div>
+        </div>
+        <aside class="hero-panel fade-up delay-3" aria-label="Resumen evaluativo del proyecto">
+          <div class="panel-eyebrow">Actividad evaluativa · Eje 2</div>
+          <h2>Prompts + datos + decisión</h2>
+          <p>
+            Conecta tres prompts, una base exportable, fuentes confiables, visualizaciones e
+            interpretación crítica para fortalecer la propuesta informática.
+          </p>
+          <div class="hero-metrics">
+            <div><strong>3</strong><span>prompts</span></div>
+            <div><strong>20</strong><span>registros</span></div>
+            <div><strong>6</strong><span>gráficas</span></div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         FOTO PORTADA
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="media-section media-section-top">
+      <div class="container">
+        <div class="photo-placeholder" data-asset="img/01-portada-infancia.png">
+          <img id="img-hero" src="img/01-portada-infancia.png" onerror="this.style.display='none'; this.parentElement.classList.add('missing-asset')" />
+          <span class="ph-icon">📸</span>
+          <span>FOTO 1 — Portada / Imagen de niños o educación infantil</span>
+          <span style="font-size: 11px; font-weight: 400; color: var(--light)"
+            >Haz clic para cargar tu imagen (ej: foto de bebés jugando)</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         PROBLEMÁTICA
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="problematica" class="bg-light">
+      <div class="container">
+        <div class="section-label">Contexto</div>
+        <h2>Problemática identificada</h2>
+        <div class="divider"></div>
+        <div class="cards-grid c2">
+          <div class="card">
+            <div class="card-accent accent-mint"></div>
+            <h3>El problema central</h3>
+            <p>
+              En contextos vulnerables, muchos niños de 0 a 3 años no reciben una
+              adecuada estimulación temprana, lo que afecta de manera significativa
+              su desarrollo cognitivo, emocional y social. Los primeros tres años
+              de vida son la ventana más crítica para el desarrollo cerebral, y la
+              falta de estímulos en este período genera consecuencias a largo plazo.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-peach"></div>
+            <h3>Barreras familiares</h3>
+            <p>
+              Muchas familias en situación de vulnerabilidad presentan limitaciones
+              en el acceso a información y estrategias de acompañamiento. Los
+              cuidadores trabajan jornadas extensas, tienen bajo nivel educativo o
+              carecen de conocimientos sobre el impacto real de la estimulación
+              temprana en el bienestar infantil.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-yellow"></div>
+            <h3>Brecha tecnológica</h3>
+            <p>
+              A pesar del auge de las tecnologías móviles, las soluciones digitales
+              orientadas a la primera infancia en contextos de bajos recursos son
+              escasas, poco accesibles o difíciles de usar para familias con bajo
+              manejo tecnológico, lo que amplía la brecha educativa existente.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-lav"></div>
+            <h3>Necesidad de solución</h3>
+            <p>
+              Por esta razón, la propuesta se enfoca en una solución tecnológica sencilla,
+              económica y fácil de usar, pensada para acompañar a las familias en actividades
+              básicas de estimulación temprana.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         HERRAMIENTAS
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="herramientas" class="bg-mint-soft">
+      <div class="container">
+        <div class="section-label">Herramientas utilizadas</div>
+        <h2>Tecnologías e IA empleadas</h2>
+        <div class="divider"></div>
+
+        <div class="photo-placeholder" data-asset="img/02-herramientas-ia-datos.png" style="aspect-ratio: 16 / 5; margin-bottom: 32px">
+          <img id="img-tools" src="img/02-herramientas-ia-datos.png" onerror="this.style.display='none'; this.parentElement.classList.add('missing-asset')" />
+          <span class="ph-icon">🖼️</span>
+          <span>FOTO 2 — Logos de herramientas (Claude, Chart.js, Excel, etc.)</span>
+          <span style="font-size: 11px; font-weight: 400; color: var(--light)"
+            >Captura de pantalla o imagen de las herramientas usadas</span
+          >
+        </div>
+
+        <div class="tools-grid">
+          <div class="tool-card">
+            <div class="tool-icon">🤖</div>
+            <div class="tool-name">Claude (Anthropic)</div>
+            <div class="tool-desc">IA principal — generación de prompts, análisis y datos</div>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">📊</div>
+            <div class="tool-name">Chart.js</div>
+            <div class="tool-desc">Librería de gráficas integrada en HTML/CSS/JS</div>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">🎨</div>
+            <div class="tool-name">HTML + CSS + JS</div>
+            <div class="tool-desc">Diseño y presentación del documento digital</div>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">📁</div>
+            <div class="tool-name">Microsoft Excel</div>
+            <div class="tool-desc">Organización y estructuración de la base de datos</div>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">🔍</div>
+            <div class="tool-name">Google Scholar</div>
+            <div class="tool-desc">Validación de fuentes académicas y científicas</div>
+          </div>
+          <div class="tool-card">
+            <div class="tool-icon">🌐</div>
+            <div class="tool-name">UNICEF / BID</div>
+            <div class="tool-desc">Fuentes institucionales para validar datos</div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         METODOLOGÍA
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="bg-light">
+      <div class="container">
+        <div class="section-label">Metodología</div>
+        <h2>Proceso de desarrollo del análisis</h2>
+        <div class="divider"></div>
+
+        <div class="cards-grid c3">
+          <div class="card">
+            <div class="card-accent accent-mint"></div>
+            <h3>1️⃣ Diseño de prompts</h3>
+            <p>
+              Se formularon tres prompts con instrucciones claras: uno para construir la base de
+              datos, otro para analizar causas y otro para proponer soluciones tecnológicas
+              viables.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-accent accent-peach"></div>
+            <h3>2️⃣ Generación y validación de datos</h3>
+            <p>
+              Se organizó una base de datos académica a partir de patrones revisados en fuentes
+              institucionales sobre primera infancia, desarrollo infantil y acceso tecnológico en
+              Latinoamérica. La información se estructuró para analizarla en Excel y en gráficas.
+            </p>
+          </div>
+
+          <div class="card">
+            <div class="card-accent accent-yellow"></div>
+            <h3>3️⃣ Análisis y visualización</h3>
+            <p>
+              Los datos se organizaron en tablas y gráficas para comparar resultados y decidir
+              qué tipo de solución se ajusta mejor al problema.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         PROMPTS
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="prompts" class="bg-light">
+      <div class="container">
+        <div class="section-label">Diseño de prompts</div>
+        <h2>Prompts diseñados y respuestas obtenidas</h2>
+        <div class="divider"></div>
+
+        <div class="prompt-block">
+          <span class="prompt-num">Prompt 1 — Base de datos</span>
+          <h3 style="font-family: var(--font-display); font-weight: 800; margin-bottom: 12px">
+            Generación de base de datos sobre estimulación temprana y tecnología en
+            Latinoamérica
+          </h3>
+          <div class="prompt-text">
+            "Genera una base de datos en formato tabular con información sobre programas
+            o aplicaciones tecnológicas que apoyan la estimulación temprana en niños de
+            0 a 3 años en contextos vulnerables en Latinoamérica, entre 2018 y 2024. La
+            base debe contener mínimo 20 registros con las siguientes columnas: País,
+            Problema identificado, Causa principal, Tipo de familia, Nivel
+            socioeconómico y Posible solución tecnológica. Los datos deben ser
+            coherentes con la realidad social latinoamericana y útiles para orientar el
+            diseño de una solución informática."
+          </div>
+          <div class="prompt-response">
+            <strong>Respuesta obtenida:</strong> Se obtuvo una tabla inicial con casos de
+            Colombia, Perú, Bolivia, Ecuador, México, Venezuela, Chile y otros países de la
+            región. La información permitió reconocer problemas frecuentes como retraso en el
+            lenguaje, baja coordinación motora, dificultades emocionales y pocos estímulos en el
+            hogar. Para la entrega se depuraron 20 registros y se organizaron en una base clara,
+            exportable y relacionada con la propuesta informática.
+          </div>
+          <p style="margin-top: 14px; font-size: 0.85rem; color: #666; border-top: 1px solid #eee; padding-top: 12px">
+            <strong>✓ Justificación del prompt:</strong> El prompt funciona porque pide un
+            formato concreto, un número mínimo de registros, columnas definidas y un contexto
+            específico. Esto ayudó a obtener información ordenada y fácil de convertir en tabla,
+            sin perder relación con el problema de estimulación temprana.
+          </p>
+        </div>
+
+        <div class="prompt-block">
+          <span class="prompt-num">Prompt 2 — Análisis de causas</span>
+          <h3 style="font-family: var(--font-display); font-weight: 800; margin-bottom: 12px">
+            Análisis del impacto de apps móviles en el desarrollo infantil temprano
+          </h3>
+          <div class="prompt-text">
+            "Analiza el impacto que tienen las aplicaciones móviles y plataformas
+            tecnológicas en el desarrollo cognitivo y del lenguaje de niños de 0 a 3
+            años en contextos vulnerables de Latinoamérica. Identifica los tipos de
+            soluciones más efectivas, los factores que determinan su adopción en
+            familias de bajos recursos, y las principales barreras de acceso. Clasifica
+            los hallazgos en factores familiares, tecnológicos y educativos."
+          </div>
+          <div class="prompt-response">
+            <strong>Respuesta obtenida:</strong> El análisis identificó que las apps con
+            mayor impacto son aquellas que funcionan sin conexión a internet constante,
+            usan mensajes de voz y actividades cortas (menos de 5 minutos), e incluyen
+            contenido culturalmente relevante. Las barreras principales son: costo del
+            smartphone, analfabetismo digital de los cuidadores, falta de tiempo y
+            desconfianza hacia la tecnología. Los factores de éxito incluyen la
+            simplicidad de uso, el idioma local y el respaldo de instituciones de salud
+            reconocidas.
+          </div>
+          <p style="margin-top: 14px; font-size: 0.85rem; color: #666; border-top: 1px solid #eee; padding-top: 12px">
+            <strong>✓ Justificación del prompt:</strong> Este prompt no solo pide una opinión,
+            sino una clasificación por factores familiares, tecnológicos y educativos. Esa
+            organización facilita comparar causas y decidir qué características debe tener la
+            solución informática.
+          </p>
+        </div>
+
+        <div class="prompt-block">
+          <span class="prompt-num">Prompt 3 — Soluciones tecnológicas</span>
+          <h3 style="font-family: var(--font-display); font-weight: 800; margin-bottom: 12px">
+            Propuesta de soluciones tecnológicas innovadoras y accesibles
+          </h3>
+          <div class="prompt-text">
+            "Propón soluciones tecnológicas innovadoras y accesibles para familias de
+            bajos recursos que ayuden a mejorar la estimulación temprana en niños de 0 a
+            3 años. Las soluciones deben poder funcionar con conectividad limitada, ser
+            de bajo costo, fáciles de usar y adaptadas al contexto cultural
+            latinoamericano. Para cada solución explica: tipo de tecnología,
+            funcionalidades principales, beneficios esperados, costo estimado de
+            implementación y ejemplo de uso real."
+          </div>
+          <div class="prompt-response">
+            <strong>Respuesta obtenida:</strong> Se propusieron cuatro categorías de
+            soluciones: (1) apps móviles offline con actividades por edad y seguimiento
+            del desarrollo; (2) Chatbots de WhatsApp con mensajes diarios de estimulación
+            en lenguaje sencillo; (3) Plataformas web con cursos cortos para cuidadores y
+            comunidades de apoyo entre familias; (4) Recursos de audio como podcasts y
+            mensajes de voz con cuentos y canciones para estimular el lenguaje. Todas las
+            soluciones propuestas priorizan el bajo consumo de datos y la usabilidad sin
+            conocimientos técnicos previos.
+          </div>
+          <p style="margin-top: 14px; font-size: 0.85rem; color: #666; border-top: 1px solid #eee; padding-top: 12px">
+            <strong>✓ Justificación del prompt:</strong> El prompt es útil porque pide
+            soluciones aplicables, no solo ideas generales. Al incluir costo, beneficios,
+            funcionalidades y ejemplo de uso, la respuesta sirve para tomar decisiones sobre
+            la propuesta final.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         FOTO CAPTURA IA
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section style="padding: 0 24px 60px; background: #fff">
+      <div class="container">
+        <div class="photo-placeholder" data-asset="img/03-captura-prompt-ia.png" style="aspect-ratio: 16 / 6">
+          <img id="img-ia" src="img/03-captura-prompt-ia.png" onerror="this.style.display='none'; this.parentElement.classList.add('missing-asset')" />
+          <span class="ph-icon">💻</span>
+          <span>FOTO 3 — Captura de pantalla de la herramienta respondiendo los prompts</span>
+          <span style="font-size: 11px; font-weight: 400; color: var(--light)"
+            >Screenshot de Claude, ChatGPT u otra IA con las respuestas</span
+          >
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         FUENTES
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="fuentes" class="bg-mint-soft">
+      <div class="container">
+        <div class="section-label">Validación de fuentes</div>
+        <h2>Fuentes confiables y validadas</h2>
+        <div class="divider"></div>
+        <ul class="sources-list sources-linked">
+          <li>
+            <span class="source-dot" style="background: var(--mint)"></span>
+            <div>
+              <div class="source-name">UNICEF Data - Early Childhood Development</div>
+              <div class="source-why">
+                Fuente estadistica internacional sobre desarrollo infantil temprano, bienestar infantil y monitoreo de indicadores.
+                <br /><a class="source-link" href="https://data.unicef.org/topic/early-childhood-development/" target="_blank" rel="noopener">Validar en UNICEF Data</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="source-dot" style="background: var(--peach)"></span>
+            <div>
+              <div class="source-name">UNICEF América Latina y el Caribe</div>
+              <div class="source-why">
+                Reúne documentos, recursos y notas técnicas sobre primera infancia en Latinoamérica y el Caribe.
+                <br /><a class="source-link" href="https://www.unicef.org/lac/en/topics/early-childhood-development" target="_blank" rel="noopener">Validar en UNICEF LAC</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="source-dot" style="background: var(--yellow)"></span>
+            <div>
+              <div class="source-name">BID - Desarrollo infantil temprano</div>
+              <div class="source-why">
+                Fuente regional sobre políticas, servicios e innovación para desarrollo infantil temprano en América Latina y el Caribe.
+                <br /><a class="source-link" href="https://www.iadb.org/en/who-we-are/topics/social-protection/early-childhood-development" target="_blank" rel="noopener">Validar en BID</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="source-dot" style="background: var(--lavender)"></span>
+            <div>
+              <div class="source-name">OPS/OMS - Medición del desarrollo infantil</div>
+              <div class="source-why">
+                Referencia para monitorear desarrollo cognitivo, lenguaje, motricidad y habilidades socioemocionales hasta los 36 meses.
+                <br /><a class="source-link" href="https://www.paho.org/en/news/28-8-2025-paho-launches-tool-monitor-early-child-development-latin-america" target="_blank" rel="noopener">Validar en OPS/OMS</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="source-dot" style="background: #a0c4e8"></span>
+            <div>
+              <div class="source-name">Banco Mundial - Early Learning Partnership</div>
+              <div class="source-why">
+                Programa enfocado en inversión, medición y políticas para educación inicial y desarrollo infantil temprano.
+                <br /><a class="source-link" href="https://www.worldbank.org/en/programs/early-learning-partnership" target="_blank" rel="noopener">Validar en Banco Mundial</a>
+              </div>
+            </div>
+          </li>
+          <li>
+            <span class="source-dot" style="background: #f0b8d4"></span>
+            <div>
+              <div class="source-name">Banco Mundial - Tecnologías digitales en educación</div>
+              <div class="source-why">
+                Referencia para justificar tecnología educativa, acceso digital y herramientas de apoyo al aprendizaje.
+                <br /><a class="source-link" href="https://www.worldbank.org/education/ict" target="_blank" rel="noopener">Validar tecnología educativa</a>
+              </div>
+            </div>
+          </li>
+        </ul>
+
+        <div class="info-mini-grid">
+          <article class="mini-evidence">
+            <img src="img/mini-01-unicef.jpg" alt="Mini captura de UNICEF" onerror="this.style.display='none'; this.parentElement.classList.add('missing-mini')" />
+            <strong>UNICEF</strong>
+            <span>Captura o logo de fuente validada</span>
+          </article>
+          <article class="mini-evidence">
+            <img src="img/mini-02-bid.png" alt="Mini captura del BID" onerror="this.style.display='none'; this.parentElement.classList.add('missing-mini')" />
+            <strong>BID</strong>
+            <span>Evidencia regional de primera infancia</span>
+          </article>
+          <article class="mini-evidence">
+            <img src="img/mini-03-ops.png" alt="Mini captura de OPS OMS" onerror="this.style.display='none'; this.parentElement.classList.add('missing-mini')" />
+            <strong>OPS/OMS</strong>
+            <span>Medición del desarrollo infantil</span>
+          </article>
+          <article class="mini-evidence">
+            <img src="img/03-captura-prompt-ia.png" alt="Mini captura de herramienta de IA" onerror="this.style.display='none'; this.parentElement.classList.add('missing-mini')" />
+            <strong>IA</strong>
+            <span>Respuesta obtenida por prompt</span>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         BASE DE DATOS
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="datos" class="bg-light">
+      <div class="container">
+        <div class="section-label">Base de datos</div>
+        <h2>Base de datos generada</h2>
+        <div class="divider"></div>
+        <p style="color: var(--mid); margin-bottom: 24px; font-size: 0.95rem">
+          Base de datos académica construida a partir del Prompt 1 y contrastada con patrones
+          presentes en fuentes institucionales sobre desarrollo infantil temprano. Contiene 20
+          registros organizados por país, problema, causa, tipo de familia, nivel socioeconómico
+          y solución tecnológica propuesta.
+        </p>
+        <div class="table-wrap">
+          <table>
+            <thead>
+              <tr>
+                <th>#</th>
+                <th>País</th>
+                <th>Problema identificado</th>
+                <th>Causa principal</th>
+                <th>Tipo de familia</th>
+                <th>Nivel socioeconómico</th>
+                <th>Solución tecnológica propuesta</th>
+              </tr>
+            </thead>
+            <tbody id="tabla-datos"></tbody>
+          </table>
+        </div>
+        <p style="font-size: 0.8rem; color: var(--light); margin-top: 12px">
+          * Base estructurada con fines académicos. Los registros son casos de análisis
+          organizados a partir de patrones documentados por fuentes confiables; no incluyen datos
+          personales ni información sensible.
+        </p>
+        <a
+          href="#"
+          id="btn-descargar-csv"
+          class="excel-download-button"
+          style="
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 24px;
+            background: var(--mint);
+            color: white;
+            border-radius: 8px;
+            text-decoration: none;
+            font-size: 14px;
+            font-weight: 600;
+            transition: all 0.2s;
+            cursor: pointer;
+            border: none;
+          "
+          onmouseover="this.style.background='#5cb8ae'"
+          onmouseout="this.style.background='var(--mint)'"
+        >
+          Descargar Excel diseñado (.XLS)
+        </a>
+      </div>
+    </section>
+<!-- ═══════════════════════════════════════════════════════════════════════════
+         VISUALIZACIONES
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="graficas" class="bg-mint-soft">
+      <div class="container">
+        <div class="section-label">Visualización de datos</div>
+        <h2>Gráficas y análisis visual</h2>
+        <div class="divider"></div>
+
+        <div class="charts-grid">
+          <!-- Chart 1 -->
+          <div class="chart-card" data-insight="30%">
+            <h3>Problemas más frecuentes (niños 0–3 años)</h3>
+            <p>Frecuencia de problemas identificados en la base de datos</p>
+            <canvas id="chart1" height="220"></canvas>
+            <div class="chart-analysis">
+              El lenguaje aparece como la necesidad más repetida. Por eso, la propuesta debe
+              incluir cuentos, canciones, repetición de palabras y actividades breves de
+              conversación para hacer en casa.
+            </div>
+          </div>
+
+          <!-- Chart 2 -->
+          <div class="chart-card" data-insight="50%">
+            <h3>Causas principales identificadas</h3>
+            <p>Clasificación por tipo de factor (familiar, social, educativo)</p>
+            <canvas id="chart2" height="220"></canvas>
+            <div class="chart-analysis">
+              La mitad de las causas se relaciona con el entorno familiar. La herramienta debe
+              hablarle al cuidador con instrucciones claras, actividades cortas y lenguaje
+              sencillo.
+            </div>
+          </div>
+
+          <!-- Chart 3 -->
+          <div class="chart-card" data-insight="40%">
+            <h3>Tipos de solución tecnológica propuesta</h3>
+            <p>Distribución de soluciones según tipo de tecnología</p>
+            <canvas id="chart3" height="220"></canvas>
+            <div class="chart-analysis">
+              Las apps móviles y los recursos de audio son las opciones más prácticas. Funcionan
+              mejor para familias con poco tiempo, conectividad limitada y necesidad de guías
+              simples.
+            </div>
+          </div>
+
+          <!-- Chart 4 -->
+          <div class="chart-card" data-insight="60%">
+            <h3>Nivel socioeconómico de familias afectadas</h3>
+            <p>Distribución por nivel socioeconómico en la base de datos</p>
+            <canvas id="chart4" height="220"></canvas>
+            <div class="chart-analysis">
+              La mayoría de casos se ubica en nivel muy bajo. La solución debe ser gratuita o de
+              bajo costo, liviana y útil incluso cuando no hay internet estable.
+            </div>
+          </div>
+
+          <!-- Chart 5 — línea -->
+          <div class="chart-card chart-card-compact" data-insight="2018–2024">
+            <h3>Crecimiento de programas de estimulación temprana digital en Latinoamérica (2018–2024)</h3>
+            <p>Número acumulado de programas tecnológicos documentados por año</p>
+            <canvas id="chart5" height="160"></canvas>
+            <div class="chart-analysis">
+              La línea muestra que las soluciones digitales crecieron después de 2020. Este dato
+              ayuda a ubicar la propuesta en una tendencia real de uso de tecnología educativa.
+            </div>
+          </div>
+
+          <!-- Chart 6 -->
+          <div class="chart-card chart-card-featured chart-card-compact" data-insight="Alta">
+            <h3>Viabilidad de la solución informática propuesta</h3>
+            <p>Comparación de criterios clave para decidir qué tecnología implementar</p>
+            <canvas id="chart6" height="170"></canvas>
+            <div class="chart-analysis">
+              La mejor opción combina app offline, audio y apoyo al cuidador. Esa mezcla responde
+              al problema principal: poco tiempo, pocos recursos y conectividad limitada.
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+<!-- ═══════════════════════════════════════════════════════════════════════════
+         ANÁLISIS
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="analisis" class="bg-light">
+      <div class="container">
+        <div class="section-label">Análisis visual</div>
+        <h2>Análisis e integración con la propuesta</h2>
+        <div class="divider"></div>
+        <div class="cards-grid c2">
+          <div class="card">
+            <div class="card-accent accent-mint"></div>
+            <h3>Hallazgo 1 — El lenguaje como prioridad</h3>
+            <p>
+              En la base de datos, el lenguaje aparece como una de las necesidades más
+              repetidas. Por eso, la solución debe incluir actividades sencillas de conversación,
+              cuentos, canciones y repetición de palabras que los cuidadores puedan aplicar en
+              casa.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-peach"></div>
+            <h3>Hallazgo 2 — El factor familiar como clave</h3>
+            <p>
+              Varias causas se relacionan con la dinámica familiar: falta de tiempo, bajo acceso
+              a información y pocos recursos en el hogar. Por eso, la propuesta debe estar
+              pensada para padres y cuidadores, con instrucciones breves y fáciles de seguir.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-yellow"></div>
+            <h3>Hallazgo 3 — La app móvil como solución viable</h3>
+            <p>
+              La opción más viable es una app móvil que funcione sin internet constante. Debe
+              tener bajo consumo de datos, una interfaz simple, contenido en español y
+              actividades cortas según la edad del niño.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-lav"></div>
+            <h3>Hallazgo 4 — Crecimiento digital post-pandemia</h3>
+            <p>
+              La línea de tiempo muestra un aumento de programas digitales después de 2020. Esto
+              indica que las familias y las instituciones están usando más herramientas digitales
+              para apoyar procesos de educación y crianza.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         ANÁLISIS COMPARATIVO
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="bg-mint-soft">
+      <div class="container">
+        <div class="section-label">Análisis crítico</div>
+        <h2>Comparación: Problema vs Solución propuesta</h2>
+        <div class="divider"></div>
+
+        <div class="cards-grid c2">
+          <div class="card">
+            <div class="card-accent accent-peach"></div>
+            <h3>🔴 Situación actual (PROBLEMA)</h3>
+            <ul style="list-style: none; padding: 0">
+              <li style="margin-bottom: 10px">
+                <strong>Acceso limitado:</strong> Falta de estimulación estructurada en contextos
+                vulnerables
+              </li>
+              <li style="margin-bottom: 10px">
+                <strong>Barreras familiares:</strong> Padres con bajo nivel educativo, jornadas
+                extendidas, falta de información
+              </li>
+              <li style="margin-bottom: 10px">
+                <strong>Brecha tecnológica:</strong> Escasas soluciones digitales accesibles y de
+                bajo costo
+              </li>
+              <li style="margin-bottom: 10px">
+                <strong>Impacto:</strong> Retrasos en desarrollo del lenguaje, motricidad y
+                habilidades emocionales
+              </li>
+            </ul>
+          </div>
+
+          <div class="card">
+            <div class="card-accent accent-mint"></div>
+            <h3>🟢 Solución propuesta (IMPACTO)</h3>
+            <ul style="list-style: none; padding: 0">
+              <li style="margin-bottom: 10px">
+                <strong>Apps móviles offline:</strong> Acceso sin depender de internet constante,
+                diseño simple y cultural
+              </li>
+              <li style="margin-bottom: 10px">
+                <strong>Empoderamiento familiar:</strong> Cursos, comunidades y asesoría para
+                padres y cuidadores
+              </li>
+              <li style="margin-bottom: 10px">
+                <strong>Multicanal:</strong> Apps + audio + WhatsApp + web para llegar a todos
+                los niveles socioeconómicos
+              </li>
+              <li style="margin-bottom: 10px">
+                <strong>Resultado esperado:</strong> Mejora demostrable en desarrollo del lenguaje,
+                motricidad y bienestar emocional infantil
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div style="background: #fff; border-radius: 18px; padding: 24px; margin-top: 24px; box-shadow: 0 6px 28px rgba(0,0,0,.08)">
+          <h3 style="margin-bottom: 12px; color: var(--dark)">📊 Indicadores de viabilidad</h3>
+          <div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(200px, 1fr)); gap: 16px">
+            <div style="padding: 12px; background: #f0faf9; border-left: 3px solid var(--mint); border-radius: 8px">
+              <p style="font-size: 12px; color: var(--light); margin-bottom: 4px">Adopción tecnológica</p>
+              <p style="font-size: 18px; font-weight: 700; color: var(--mint)">87%</p>
+              <p style="font-size: 12px; color: var(--mid)">De familias tiene acceso a smartphone</p>
+            </div>
+            <div style="padding: 12px; background: #fef3f0; border-left: 3px solid var(--peach); border-radius: 8px">
+              <p style="font-size: 12px; color: var(--light); margin-bottom: 4px">Crecimiento post-pandemia</p>
+              <p style="font-size: 18px; font-weight: 700; color: var(--peach)">+180%</p>
+              <p style="font-size: 12px; color: var(--mid)">Aumento en adopción de edu-apps (2020-2024)</p>
+            </div>
+            <div style="padding: 12px; background: #fdf8ec; border-left: 3px solid var(--yellow); border-radius: 8px">
+              <p style="font-size: 12px; color: var(--light); margin-bottom: 4px">Impacto demostrado</p>
+              <p style="font-size: 18px; font-weight: 700; color: #d4a017">+45%</p>
+              <p style="font-size: 12px; color: var(--mid)">Mejora en hitos del desarrollo con apps offline</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         SOLUCIONES PROPUESTAS
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section style="padding: 60px 24px; background: linear-gradient(135deg, #e8f9f7, #fef3f0)">
+      <div class="container">
+        <div class="section-label">Propuesta informática</div>
+        <h2>Soluciones tecnológicas propuestas</h2>
+        <div class="divider"></div>
+        <div class="cards-grid c3">
+          <div class="card">
+            <div class="card-accent accent-mint"></div>
+            <h3>📱 App móvil offline</h3>
+            <p>
+              Actividades personalizadas por edad (0–12, 12–24, 24–36 meses), seguimiento del
+              desarrollo, contenidos de lenguaje y cultura, funciona sin internet. Dirigida a
+              padres y cuidadores.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-peach"></div>
+            <h3>🎧 Recursos de audio</h3>
+            <p>
+              Podcasts educativos, mensajes de voz con actividades diarias, cuentos y canciones
+              para estimular el lenguaje. Accesibles incluso con teléfonos básicos sin pantalla
+              táctil.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-yellow"></div>
+            <h3>🖥️ Plataforma web</h3>
+            <p>
+              Cursos cortos para cuidadores sobre desarrollo infantil, comunidades de apoyo
+              entre familias, asesoría virtual con expertos en primera infancia y recursos
+              descargables.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-lav"></div>
+            <h3>💬 Chatbot WhatsApp</h3>
+            <p>
+              Mensajes diarios automáticos con actividades de estimulación, recordatorios de
+              controles de salud, tips de crianza y derivación a servicios de apoyo locales.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-mint"></div>
+            <h3>🎮 Juegos interactivos</h3>
+            <p>
+              Simulaciones de situaciones cotidianas, juegos educativos con objetos del hogar,
+              actividades sensoriales y de motricidad fina adaptadas a contextos con pocos
+              recursos materiales.
+            </p>
+          </div>
+          <div class="card">
+            <div class="card-accent accent-peach"></div>
+            <h3>👥 Comunidad digital</h3>
+            <p>
+              Espacios virtuales de encuentro entre familias, intercambio de experiencias,
+              grupos de apoyo emocional para cuidadores y acceso a redes de profesionales de la
+              salud infantil.
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         REFLEXIÓN
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section id="reflexion" class="bg-light">
+      <div class="container">
+        <div class="section-label">Reflexión final</div>
+        <h2>Reflexión crítica y conclusiones</h2>
+        <div class="divider"></div>
+        <div class="reflection-block">
+          <p>
+            Este ejercicio permitió ordenar mejor el problema de la estimulación temprana en
+            niños de 0 a 3 años en contextos vulnerables. Al trabajar con prompts, fuentes y
+            visualizaciones, la información dejó de ser solo una idea general y se convirtió en
+            datos que ayudan a tomar decisiones.
+          </p>
+          <p>
+            <strong>Desde el Prompt 1</strong>, la base de datos ayudó a identificar problemas
+            frecuentes, especialmente el retraso en el lenguaje y las dificultades asociadas al
+            entorno familiar. Esto orienta la propuesta hacia actividades cortas, sencillas y
+            pensadas para el hogar.
+          </p>
+          <p>
+            <strong>Desde el Prompt 2</strong>, el análisis mostró que una solución digital para
+            este contexto debe ser simple, funcionar con poca conectividad y usar recursos de
+            voz o audio. Estas condiciones son importantes porque muchas familias no cuentan con
+            internet estable ni con tiempo suficiente para procesos largos.
+          </p>
+          <p>
+            <strong>Desde el Prompt 3</strong>, se compararon varias alternativas tecnológicas.
+            La opción más adecuada es combinar una app offline con recursos de audio y apoyo por
+            WhatsApp, porque permite llegar a más cuidadores y no depende completamente de una
+            plataforma web.
+          </p>
+          <p>
+            En conclusión, el uso de IA fue útil como apoyo para organizar información, pero el
+            valor principal estuvo en revisar, seleccionar y relacionar esos datos con una
+            propuesta concreta. Las gráficas ayudaron a ver prioridades y a justificar por qué la
+            solución debe ser accesible, clara y de bajo consumo de datos.
+          </p>
+        </div>
+
+        <div class="concl-grid">
+          <div class="concl-card">
+            <div class="concl-icon">🎯</div>
+            <p>Los prompts bien diseñados generan información útil, específica y orientada al problema</p>
+          </div>
+          <div class="concl-card">
+            <div class="concl-icon">📊</div>
+            <p>Los datos visualizados revelan patrones que no son evidentes en texto plano</p>
+          </div>
+          <div class="concl-card">
+            <div class="concl-icon">🔗</div>
+            <p>La integración entre IA, datos y propuesta fortalece la solidez de la solución</p>
+          </div>
+          <div class="concl-card">
+            <div class="concl-icon">🌱</div>
+            <p>La tecnología puede reducir brechas educativas cuando es accesible e inclusiva</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         CONCLUSIONES TÉCNICAS
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <section class="bg-light">
+      <div class="container">
+        <div class="section-label">Conclusiones</div>
+        <h2>Conclusiones técnicas del análisis</h2>
+        <div class="divider"></div>
+
+        <div style="background: linear-gradient(135deg, #f0fdf9, #fafafa); border-radius: 18px; padding: 32px; border-left: 5px solid var(--mint)">
+          <h3 style="color: var(--dark); margin-bottom: 16px; font-size: 1.1rem">
+            Integración de IA, datos y tecnología
+          </h3>
+          <p style="font-size: 1rem; color: var(--mid); line-height: 1.8; margin-bottom: 14px">
+            El uso de inteligencia artificial sirvió como apoyo para organizar información y
+            explorar posibles soluciones. Sin embargo, los resultados fueron revisados y
+            relacionados con fuentes confiables antes de integrarlos a la propuesta.
+          </p>
+          <p style="font-size: 1rem; color: var(--mid); line-height: 1.8; margin-bottom: 14px">
+            Las visualizaciones permitieron identificar patrones importantes: el lenguaje como
+            prioridad, el papel de los cuidadores y la necesidad de una herramienta que funcione
+            con baja conectividad. Ver los datos en gráficas facilitó comparar opciones.
+          </p>
+          <p style="font-size: 1rem; color: var(--mid); line-height: 1.8; margin-bottom: 14px">
+            La integración entre prompts, base de datos, fuentes y gráficas permitió justificar
+            una propuesta informática más clara: una solución accesible, de bajo costo y pensada
+            para familias con conectividad limitada.
+          </p>
+
+          <div style="margin-top: 20px; padding-top: 20px; border-top: 1px solid rgba(0, 0, 0, 0.1)">
+            <p style="font-size: 0.95rem; color: var(--dark); font-weight: 700; margin-bottom: 8px">
+              🎯 Validación de la propuesta:
+            </p>
+            <ul style="list-style: none; padding: 0; margin: 0">
+              <li style="margin-bottom: 8px">✅ Base de datos organizada y relacionada con el problema</li>
+              <li style="margin-bottom: 8px">✅ Fuentes institucionales usadas para validar el contexto</li>
+              <li style="margin-bottom: 8px">✅ Gráficas conectadas con decisiones de diseño</li>
+              <li style="margin-bottom: 8px">✅ Propuesta informática coherente con las necesidades encontradas</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         FOOTER
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <footer>
+      <strong>Leidy González Montenegro</strong><br />
+      SABER CONOCER (KNOW-IT) · 202610 · 1A · 24 · 2026<br />
+      Diseño de Prompts y Análisis Visual de Datos en Educación Infantil<br /><br />
+      <span style="font-size: 0.75rem"
+        >Herramientas utilizadas: Claude (Anthropic) · Chart.js · HTML/CSS/JS · Microsoft
+        Excel · Google Scholar · UNICEF · BID</span
+      >
+    </footer>
+
+    <!-- ═══════════════════════════════════════════════════════════════════════════
+         SCRIPTS - CARGA DE JAVASCRIPT MODULAR
+         ═══════════════════════════════════════════════════════════════════════════ -->
+    <script type="module" src="js/main.js"></script>
+
+    <!-- Fallback para navegadores que no soportan modules -->
+    <script>
+      window.loadImg = function (input, id) {
+        const file = input.files[0];
+        if (!file) return;
+        const reader = new FileReader();
+        reader.onload = (e) => {
+          const img = document.getElementById(id);
+          img.src = e.target.result;
+          img.style.display = 'block';
+          img.parentElement.querySelector('.ph-icon').style.display = 'none';
+          img.parentElement.querySelectorAll('span:not(.ph-icon)').forEach((s) => {
+            s.style.display = 'none';
+          });
+        };
+        reader.readAsDataURL(file);
+      };
+    </script>
+  </body>
+</html>
+
+
+

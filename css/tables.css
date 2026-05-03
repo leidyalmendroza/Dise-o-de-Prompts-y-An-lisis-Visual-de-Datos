@@ -1,0 +1,50 @@
+/* ═══════════════════════════════════════════════════════════════════════════
+   TABLAS
+   ═══════════════════════════════════════════════════════════════════════════ */
+
+.table-wrap {
+  overflow-x: auto;
+  border-radius: var(--card-radius);
+  box-shadow: var(--shadow);
+}
+
+table {
+  width: 100%;
+  border-collapse: collapse;
+  background: #fff;
+  min-width: 700px;
+}
+
+thead tr {
+  background: linear-gradient(90deg, var(--mint), #5cb8ae);
+}
+
+thead th {
+  padding: 13px 14px;
+  text-align: left;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 0.5px;
+  text-transform: uppercase;
+  color: #fff;
+}
+
+tbody tr {
+  border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+  transition: background var(--transition-fast);
+}
+
+tbody tr:hover {
+  background: #f0faf9;
+}
+
+tbody td {
+  padding: 11px 14px;
+  font-size: 0.85rem;
+  color: var(--mid);
+}
+
+tbody td:first-child {
+  font-weight: 700;
+  color: var(--dark);
+}
